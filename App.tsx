@@ -1,11 +1,14 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import Intro from './src/Screens/Intro';
+import UserAvator from './src/Components/UserAvator';
+import Header from './src/Components/Header';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+     {/* <Intro/> */}
+     <Header/>
     </View>
   );
 }
